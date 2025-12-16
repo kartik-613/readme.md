@@ -5,10 +5,14 @@
 <h2 align="center">Hi 👋, I'm Kartik Upadhyay</h2>
 <h4 align="center">MERN Stack Developer | Full Stack Developer</h4>
 
-- 🔭 Working as **MERN Stack Developer (SDE-1)**  
-- 🌱 Building scalable apps using **React, Node.js, Express & MongoDB**  
-- 💬 Ask me about **MERN Stack, REST APIs, Authentication**  
-- 📫 Reach me at **kartikupadhyay613@gmail.com**  
+<p align="center">
+  🚀 <a href="https://kartik-portfolio-gray.vercel.app/" target="_blank"><b>View My Portfolio</b></a>
+</p>
+
+- 🔭 Working as **MERN Stack Developer (SDE-1)**
+- 🌱 Building scalable apps using **React, Node.js, Express & MongoDB**
+- 💬 Ask me about **MERN Stack, REST APIs, Authentication**
+- 📫 Reach me at **kartikupadhyay613@gmail.com**
 
 ### 🔗 Connect with me
 - GitHub: https://github.com/kartik-613  
