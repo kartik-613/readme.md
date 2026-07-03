@@ -16,7 +16,8 @@
 
 ### 🔗 Connect with me
 - GitHub: https://github.com/kartik-613  
-- LinkedIn: https://linkedin.com/in/kartik-upadhyay11  
+- LinkedIn: https://linkedin.com/in/kartik-upadhyay11
+- Portfolio: https://kartik-portfolio-gray.vercel.app
 
 ---
 
